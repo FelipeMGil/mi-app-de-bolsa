@@ -1,4 +1,4 @@
-# 🤖 Informe Automático Cuantitativo (2026-11-25 02:12)
+# 🤖 Informe Automático Cuantitativo (2026-11-26 01:44)
 * **Activo Analizado:** ^IBEX
 * **Precio de Cierre de Hoy:** nan
 
