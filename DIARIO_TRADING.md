@@ -1,6 +1,6 @@
-# 🤖 Informe Automático Cuantitativo (2026-11-26 01:44)
+# 🤖 Informe Automático Cuantitativo (2026-11-27 01:39)
 * **Activo Analizado:** ^IBEX
-* **Precio de Cierre de Hoy:** nan
+* **Precio de Cierre de Hoy:** 19057.90
 
 ## 📊 Estado de las Estrategias de Tendencia:
 * **Cruce 20/50 (Corto/Medio plazo):** El mercado se encuentra en fase de **BAJA (Bajista)**.
