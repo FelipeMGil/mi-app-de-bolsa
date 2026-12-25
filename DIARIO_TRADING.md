@@ -1,4 +1,4 @@
-# 🤖 Informe Automático Cuantitativo (2026-12-24 22:42)
+# 🤖 Informe Automático Cuantitativo (2026-12-25 22:42)
 * **Activo Analizado:** ^IBEX
 * **Precio de Cierre de Hoy:** 19532.30
 
